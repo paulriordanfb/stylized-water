@@ -1,0 +1,12 @@
+{
+  "servers": {
+    "godot": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["/Users/paulriordan/git/godot-mcp/build/index.js"],
+      "env": {
+        "GODOT_PATH": "/Users/paulriordan/Downloads/Godot_mono.app/Contents/MacOS/Godot"
+      }
+    }
+  }
+}

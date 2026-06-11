@@ -1,0 +1,10 @@
+# Godot
+.godot/
+*.import
+
+# Screenshots from dev iterations
+*.png
+!icon.svg
+
+# OS
+.DS_Store
