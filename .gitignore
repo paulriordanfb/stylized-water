@@ -4,6 +4,7 @@
 
 # Screenshots from dev iterations
 *.png
+!reference.png
 !icon.svg
 
 # OS
